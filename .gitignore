@@ -2,3 +2,8 @@
 *.exe
 *.syso
 *.log
+
+# local runtime data (never commit the clipboard history)
+*.db
+*.db-wal
+*.db-shm
